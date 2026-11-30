@@ -65,6 +65,6 @@ prompt-quizzer/
 - Saving high scores with local storage
 ## Author
  
-**Your Name**
-GitHub: [@your-username](https://github.com/your-username)
+**AAYUSH AGGARWAL**
+GitHub:https://github.com/Aayush-Aggarwal18/Quiz-4-assign-web-dev
  
